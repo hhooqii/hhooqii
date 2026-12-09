@@ -25,4 +25,16 @@ I am a Civil Engineering in Computer Science and Telecommunications student. I c
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git"/>
 </p>
 
+### Ciberseguridad y redes:
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="wireshark"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="burp suite"/>
+  <img src="https://img.shields.io/badge/Hydra-444444?style=for-the-badge" alt="hydra"/>
+  <img src="https://img.shields.io/badge/cURL-073551?style=for-the-badge&logo=curl&logoColor=white" alt="curl"/>
+  <img src="https://img.shields.io/badge/Scapy-3776AB?style=for-the-badge" alt="scapy"/>
+  <img src="https://img.shields.io/badge/OpenSSH-444444?style=for-the-badge" alt="openssh"/>
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="latex"/>
+</p>
+
 ###
